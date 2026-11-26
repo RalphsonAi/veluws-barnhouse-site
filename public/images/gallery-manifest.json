@@ -1,0 +1,170 @@
+[
+  {
+    "id": "exterior-deck-lounge",
+    "src": "/images/gallery/exterior-deck-lounge.jpg",
+    "alt": "Outdoor deck lounge area with the barn's black facade",
+    "category": "exterior"
+  },
+  {
+    "id": "exterior-deck-wide",
+    "src": "/images/gallery/exterior-deck-wide.jpg",
+    "alt": "Wide view of the deck and garden",
+    "category": "exterior"
+  },
+  {
+    "id": "exterior-facade-detail",
+    "src": "/images/gallery/exterior-facade-detail.jpg",
+    "alt": "Close-up of the painted brick gable end",
+    "category": "exterior"
+  },
+  {
+    "id": "exterior-entrance",
+    "src": "/images/gallery/exterior-entrance.jpg",
+    "alt": "Front entrance framed by olive trees",
+    "category": "exterior"
+  },
+  {
+    "id": "exterior-deck-dining",
+    "src": "/images/gallery/exterior-deck-dining.jpg",
+    "alt": "Deck dining table with the barn behind",
+    "category": "exterior"
+  },
+  {
+    "id": "great-room-overview",
+    "src": "/images/gallery/great-room-overview.jpg",
+    "alt": "Open-plan living, dining and kitchen area beneath the vaulted ceiling",
+    "category": "living"
+  },
+  {
+    "id": "living-room-wide",
+    "src": "/images/gallery/living-room-wide.jpg",
+    "alt": "Living area with sectional sofa and exposed beams",
+    "category": "living"
+  },
+  {
+    "id": "living-kitchen-view",
+    "src": "/images/gallery/living-kitchen-view.jpg",
+    "alt": "View across the living area toward the kitchen",
+    "category": "living"
+  },
+  {
+    "id": "living-room-birdseye",
+    "src": "/images/gallery/living-room-birdseye.jpg",
+    "alt": "Living room seating area from above",
+    "category": "living"
+  },
+  {
+    "id": "living-room-lounge",
+    "src": "/images/gallery/living-room-lounge.jpg",
+    "alt": "Cozy lounge corner with armchairs",
+    "category": "living"
+  },
+  {
+    "id": "kitchen-island",
+    "src": "/images/gallery/kitchen-island.jpg",
+    "alt": "Kitchen island with rattan bar stools",
+    "category": "kitchen"
+  },
+  {
+    "id": "kitchen-coffee-corner",
+    "src": "/images/gallery/kitchen-coffee-corner.jpg",
+    "alt": "Coffee corner with terracotta tile backsplash",
+    "category": "kitchen"
+  },
+  {
+    "id": "kitchen-dark-cabinetry",
+    "src": "/images/gallery/kitchen-dark-cabinetry.jpg",
+    "alt": "Kitchen with dark cabinetry and pendant lighting",
+    "category": "kitchen"
+  },
+  {
+    "id": "kitchen-styling",
+    "src": "/images/gallery/kitchen-styling.jpg",
+    "alt": "Styled kitchen counter detail",
+    "category": "kitchen"
+  },
+  {
+    "id": "dining-table-long",
+    "src": "/images/gallery/dining-table-long.jpg",
+    "alt": "Long dining table set for a group",
+    "category": "dining"
+  },
+  {
+    "id": "dining-area-wide",
+    "src": "/images/gallery/dining-area-wide.jpg",
+    "alt": "Dining area beneath paper lantern pendants",
+    "category": "dining"
+  },
+  {
+    "id": "bedroom-loft-rattan",
+    "src": "/images/gallery/bedroom-loft-rattan.jpg",
+    "alt": "Loft bedroom with rattan headboard",
+    "category": "bedroom"
+  },
+  {
+    "id": "bedroom-twin-beds",
+    "src": "/images/gallery/bedroom-twin-beds.jpg",
+    "alt": "Twin bed bedroom under the eaves",
+    "category": "bedroom"
+  },
+  {
+    "id": "bedroom-double",
+    "src": "/images/gallery/bedroom-double.jpg",
+    "alt": "Bright double bedroom",
+    "category": "bedroom"
+  },
+  {
+    "id": "bedroom-attic-twin",
+    "src": "/images/gallery/bedroom-attic-twin.jpg",
+    "alt": "Attic bedroom with exposed beams",
+    "category": "bedroom"
+  },
+  {
+    "id": "bathroom-vanity",
+    "src": "/images/gallery/bathroom-vanity.jpg",
+    "alt": "Bathroom vanity with round mirror",
+    "category": "bathroom"
+  },
+  {
+    "id": "bathroom-terracotta",
+    "src": "/images/gallery/bathroom-terracotta.jpg",
+    "alt": "Terracotta-tiled bathroom with brass fixtures",
+    "category": "bathroom"
+  },
+  {
+    "id": "bathroom-toilet",
+    "src": "/images/gallery/bathroom-toilet.jpg",
+    "alt": "Powder room detail",
+    "category": "bathroom"
+  },
+  {
+    "id": "loft-ladder",
+    "src": "/images/gallery/loft-ladder.jpg",
+    "alt": "Ladder up to the sleeping loft",
+    "category": "interior"
+  },
+  {
+    "id": "hallway-barn-door",
+    "src": "/images/gallery/hallway-barn-door.jpg",
+    "alt": "Hallway with sliding barn door",
+    "category": "interior"
+  },
+  {
+    "id": "styling-corner",
+    "src": "/images/gallery/styling-corner.jpg",
+    "alt": "Styled corner with rattan mirror and chair",
+    "category": "interior"
+  },
+  {
+    "id": "kitchen-shelf-detail",
+    "src": "/images/gallery/kitchen-shelf-detail.jpg",
+    "alt": "Open shelf styling detail",
+    "category": "interior"
+  },
+  {
+    "id": "living-shelf-detail",
+    "src": "/images/gallery/living-shelf-detail.jpg",
+    "alt": "Floating shelf styling above the sofa",
+    "category": "interior"
+  }
+]

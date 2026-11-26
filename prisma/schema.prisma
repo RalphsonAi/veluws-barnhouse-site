@@ -1,0 +1,61 @@
+// Local dev uses SQLite (file:./dev.db) for zero-setup testing.
+// Before going live, switch the datasource below to:
+//   provider = "postgresql"
+//   url      = env("DATABASE_URL")
+// and run `npx prisma migrate dev` again against the real Neon connection string.
+// Enums are deliberately modeled as plain strings (see src/lib/enums.ts for the
+// allowed values) rather than Prisma `enum`, since SQLite has no native enum type
+// and this keeps the schema identical across dev (SQLite) and prod (Postgres).
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Booking {
+  id          String   @id @default(uuid())
+  type        String // "OVERNIGHT" | "WORKSHOP"
+  startDate   DateTime // check-in date, or workshop date
+  endDate     DateTime // checkout date (exclusive), or same day as startDate for workshops
+  timeSlot    String? // "FULL_DAY" | "MORNING" | "AFTERNOON" (workshop only)
+  occasion    String? // the guest's selected "type of booking" (e.g. "Girls weekend", "Workshop")
+  guestName   String
+  guestEmail  String
+  guestPhone  String?
+  numGuests   Int
+  notes       String?
+  priceCents  Int
+  currency    String   @default("EUR")
+  status      String // "PENDING" | "CONFIRMED" | "CANCELLED"
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([startDate, endDate])
+  @@index([status])
+}
+
+model BlockedDate {
+  id         String   @id @default(uuid())
+  source     String // "AIRBNB_ICAL" | "MANUAL"
+  startDate  DateTime
+  endDate    DateTime // exclusive, mirrors iCal DTEND semantics
+  uid        String?  @unique // iCal event UID; null for MANUAL blocks
+  rawSummary String?
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@index([startDate, endDate])
+  @@index([source])
+}
+
+model IcalSyncLog {
+  id             String   @id @default(uuid())
+  ranAt          DateTime @default(now())
+  status         String // "SUCCESS" | "FAILURE"
+  errorMessage   String?
+  eventsImported Int?
+}

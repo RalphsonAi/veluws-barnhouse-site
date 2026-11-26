@@ -1,0 +1,19 @@
+name: Scheduled cron (iCal sync)
+
+# Vercel's free Hobby plan only allows daily cron, which is too infrequent to
+# keep the Airbnb calendar in sync. This runs every 30 minutes for free
+# instead. Requires two repo secrets: SITE_URL (e.g. https://veluwsbarnhouse.nl)
+# and CRON_SECRET (must match the CRON_SECRET env var set on the deployed app).
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch: {}
+
+jobs:
+  sync-ical:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sync Airbnb calendar
+        run: |
+          curl -fsS -H "x-cron-secret: ${{ secrets.CRON_SECRET }}" \
+            "${{ secrets.SITE_URL }}/api/cron/sync-ical"
