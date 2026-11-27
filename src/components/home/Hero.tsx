@@ -24,10 +24,10 @@ export function Hero() {
       <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-black/10" />
       <div className="relative z-10 flex w-full flex-col gap-6 px-6 pb-16 sm:px-10 sm:pb-24">
         <p className="text-xs font-medium uppercase tracking-[0.14em] text-white/90">{site.location[locale]}</p>
-        <h1 className="max-w-3xl font-serif text-3xl font-medium leading-[1.1] text-white sm:text-5xl">
+        <h1 className="max-w-3xl whitespace-pre-line font-serif text-3xl font-medium leading-[1.1] text-white sm:text-5xl">
           {t.home.hero.headline}
         </h1>
-        <p className="max-w-xl text-sm text-white/80">{site.tagline[locale]}</p>
+        <p className="max-w-xl text-sm text-white/80">{t.home.hero.body}</p>
         <div className="flex flex-wrap gap-3">
           <Link
             href="/book"

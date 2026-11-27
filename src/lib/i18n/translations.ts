@@ -11,30 +11,30 @@ const dict = {
     },
     home: {
       hero: {
-        headline: "Van Rustige Weekenden tot Productieve Werkdagen",
+        headline: "Rustige Weekenden\nProductieve Weekdagen",
+        body: "Boek de schuur via Airbnb voor een weekendje weg — of plan je zakelijke bijeenkomst, privéfeest of fotoshoot doordeweeks.",
         cta: "Boek Je Verblijf",
         ctaSecondary: "Bekijk op Airbnb",
       },
       featureGrid: {
-        heading: "Eén Schuur, Drie Mogelijkheden",
-        subheading:
-          "Of je nu hier komt om te werken, te vieren, of gewoon even niets te doen — de schuur past zich aan.",
+        heading: "Onze mogelijkheden",
+        subheading: "Een plek voor al je wensen",
         ctaLabel: "Aanvraag indienen →",
         captions: [
           {
-            title: "Workshops & Vergaderingen",
-            body: "Boek een dag of halve dag voor een offsite, teamsessie of workshop — een grote tafel, alle ruimte, en een omgeving waar iedereen scherp blijft.",
+            title: "Zakelijk",
+            body: "Een werkruimte die geen hotel-vergaderzaal is.",
             bullets: ["Workshops & offsites", "Zakelijke bijeenkomsten", "Foto- & video-opnames"],
           },
           {
-            title: "Weekendjes & Midweken Weg",
-            body: "3 slaapkamers, 9 bedden — genoeg ruimte voor een groep vrienden of familie om een paar dagen helemaal tot rust te komen.",
-            bullets: ["Overnachtingen", "Tot 10 gasten", "Direct boeken via Airbnb"],
+            title: "Privé",
+            body: "Verzamel de mensen van wie je houdt op een plek die als thuis voelt.",
+            bullets: ["Vrienden- & familie-evenementen", "Vriendinnenweekends", "Speciale bijeenkomsten"],
           },
           {
-            title: "Feesten & Evenementen",
-            body: "Van verjaardagen tot vriendinnenweekenden — het terras en de open leefruimte zijn gemaakt om met een groep te vieren.",
-            bullets: ["Vrienden- & familie-evenementen", "Vriendinnenweekends", "Speciale bijeenkomsten"],
+            title: "Weekendjes weg",
+            body: "Volledige weekenden & overnachtingen.",
+            bullets: ["Overnachtingen", "Tot 10 gasten", "Direct boeken via Airbnb"],
           },
         ],
       },
@@ -52,48 +52,6 @@ const dict = {
           {
             title: "Bevestigd binnen 24 uur",
             body: "We bevestigen de boeking en prijs binnen 24 uur.",
-          },
-        ],
-      },
-      splitFeature: {
-        heading: "Meer dan een Plek om te Slapen",
-        items: [
-          {
-            title: "Drie Slaapkamers, Negen Bedden",
-            body: "Een gezellige hoofdslaapkamer met tweepersoonsbed, een open vide met vier eenpersoonsbedden, en een afgesloten bovenkamer met nog eens vier eenpersoonsbedden.",
-          },
-          {
-            title: "Een Andere Soort Vergaderruimte",
-            body: "Boek de schuur voor een dag of halve dag — een verandering van omgeving voor een workshop, offsite of teamsessie.",
-          },
-          {
-            title: "4,84 van de 5 Sterren op Airbnb",
-            body: "Superhost Anne Céline verwelkomt hier al 2 jaar gasten, met 61 recensies op Airbnb.",
-          },
-          {
-            title: "Tussen Apeldoorn en Vaassen",
-            body: "Bos en heide op enkele minuten afstand, met de rust van het platteland vlak buiten de deur.",
-          },
-        ],
-      },
-      faq: {
-        heading: "Veelgestelde Vragen",
-        items: [
-          {
-            q: "Hoe boek ik mijn verblijf?",
-            a: "Ga naar de boekingspagina, kies Overnachting of Dagdeel, kies je data en dien je aanvraag in. We reageren binnen 24 uur om te bevestigen of een ander moment voor te stellen.",
-          },
-          {
-            q: "Kan ik alleen een dag boeken voor een workshop of vergadering?",
-            a: "Ja — kies het tabblad 'Dagdeel' op de boekingspagina om een hele of halve dag apart te reserveren van een overnachting.",
-          },
-          {
-            q: "Is dit dezelfde kalender als jullie Airbnb-advertentie?",
-            a: "Ja. De beschikbaarheid hier wordt gesynchroniseerd met onze Airbnb-kalender, dus een datum die aan één kant geboekt is, is ook niet beschikbaar aan de andere kant.",
-          },
-          {
-            q: "Wat is jullie annuleringsbeleid?",
-            a: "Placeholder — de eigenaar bevestigt hier nog het exacte annulerings-/terugbetalingsbeleid.",
           },
         ],
       },
@@ -181,30 +139,30 @@ const dict = {
     },
     home: {
       hero: {
-        headline: "From Relaxed Weekends to Productive Weekdays",
+        headline: "From Relaxed Weekends\nTo Productive Weekdays",
+        body: "Book the barn on Airbnb for a weekend away — or plan your business, private events, photoshoots and more.",
         cta: "Book Your Stay",
         ctaSecondary: "View on Airbnb",
       },
       featureGrid: {
-        heading: "One Barn, Three Ways to Use It",
-        subheading:
-          "Whether you're here to work, to celebrate, or to do nothing at all — the barn adapts.",
+        heading: "Our possibilities",
+        subheading: "A home to accommodate all your needs",
         ctaLabel: "Request booking →",
         captions: [
           {
-            title: "Workshops & Meetings",
-            body: "Book a day or half-day for an offsite, team session, or workshop — a big table, plenty of room, and a setting that keeps everyone focused.",
+            title: "Business",
+            body: "A working space that isn't a hotel conference room.",
             bullets: ["Workshops & offsites", "Business meetings", "Photo & video shoots"],
           },
           {
-            title: "Weekends & Midweek Getaways",
-            body: "3 bedrooms, 9 beds — plenty of room for a group of friends or family to properly unwind for a few days.",
-            bullets: ["Overnight stays", "Up to 10 guests", "Instant booking on Airbnb"],
+            title: "Private",
+            body: "Gather the people you like in a place that feels like a home.",
+            bullets: ["Friends & family events", "Girls weekends", "Special gatherings"],
           },
           {
-            title: "Parties & Events",
-            body: "From birthdays to girls' weekends — the deck and open living space are built for celebrating as a group.",
-            bullets: ["Friends & family events", "Girls weekends", "Special gatherings"],
+            title: "Getaway weekends",
+            body: "Full weekend & overnight stays.",
+            bullets: ["Overnight stays", "Up to 10 guests", "Instant booking on Airbnb"],
           },
         ],
       },
@@ -222,48 +180,6 @@ const dict = {
           {
             title: "Confirmed within 24h",
             body: "We'll confirm booking and price within 24 hours.",
-          },
-        ],
-      },
-      splitFeature: {
-        heading: "More Than a Place to Stay",
-        items: [
-          {
-            title: "Three Bedrooms, Nine Beds",
-            body: "A cozy main bedroom with a double bed, an open loft with four single beds, and an enclosed upstairs room with four more single beds.",
-          },
-          {
-            title: "A Different Kind of Meeting Room",
-            body: "Book the barn for a day or half-day — a change of scenery for a workshop, offsite, or team session.",
-          },
-          {
-            title: "4.84 out of 5 Stars on Airbnb",
-            body: "Superhost Anne Céline has been welcoming guests here for 2 years, with 61 reviews on Airbnb.",
-          },
-          {
-            title: "Between Apeldoorn and Vaassen",
-            body: "Forest and heathland minutes away, with the quiet of the countryside right outside the door.",
-          },
-        ],
-      },
-      faq: {
-        heading: "Common Questions",
-        items: [
-          {
-            q: "How do I book my stay?",
-            a: "Head to the Book page, choose Overnight Stay or Partial Day, pick your dates and submit your request. We'll reply within 24 hours to confirm or suggest another time.",
-          },
-          {
-            q: "Can I book just a day for a workshop or meeting?",
-            a: "Yes — choose the 'Partial Day' tab on the booking page to reserve a full day or half-day separately from an overnight stay.",
-          },
-          {
-            q: "Is this the same calendar as your Airbnb listing?",
-            a: "Yes. Availability here is kept in sync with our Airbnb calendar, so a date that's booked on either side won't be available on the other.",
-          },
-          {
-            q: "What's your cancellation policy?",
-            a: "Placeholder — the owner will confirm the exact cancellation/refund policy to publish here.",
           },
         ],
       },
