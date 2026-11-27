@@ -6,7 +6,7 @@ export function HowItWorks() {
   const { t } = useLocale();
 
   return (
-    <section className="mx-auto w-full max-w-6xl px-6 py-20 sm:px-10">
+    <section id="availability" className="mx-auto w-full max-w-6xl px-6 py-20 sm:px-10">
       <h2 className="mb-12 text-center font-serif text-3xl font-medium text-foreground sm:text-4xl">
         {t.home.howItWorks.heading}
       </h2>

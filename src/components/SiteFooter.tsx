@@ -16,10 +16,11 @@ export function SiteFooter() {
             <p>{site.location[locale]}</p>
           </div>
           <nav className="flex flex-wrap gap-6">
-            <Link href="/gallery" className="hover:text-foreground">{t.common.nav.gallery}</Link>
-            <Link href="/area" className="hover:text-foreground">{t.common.nav.area}</Link>
-            <Link href="/reviews" className="hover:text-foreground">{t.common.nav.reviews}</Link>
-            <Link href="/book" className="hover:text-foreground">{t.common.bookNow}</Link>
+            <Link href="/#options" className="hover:text-foreground">{t.common.nav.whatWeHost}</Link>
+            <Link href="/#gallery" className="hover:text-foreground">{t.gallery.heading}</Link>
+            <Link href="/#availability" className="hover:text-foreground">{t.common.nav.availability}</Link>
+            <Link href="/#reviews" className="hover:text-foreground">{t.common.nav.reviews}</Link>
+            <Link href="/#request" className="hover:text-foreground">{t.common.bookNow}</Link>
             <a href={site.airbnbUrl} target="_blank" rel="noopener" className="hover:text-foreground">
               {t.common.viewOnAirbnb}
             </a>

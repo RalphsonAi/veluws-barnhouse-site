@@ -3,8 +3,8 @@ export type Locale = "nl" | "en";
 const dict = {
   nl: {
     common: {
-      nav: { home: "Home", gallery: "Galerij", area: "Omgeving", reviews: "Reviews" },
-      bookNow: "Boek Nu",
+      nav: { whatWeHost: "Wat wij bieden", pricing: "Prijzen", availability: "Beschikbaarheid", reviews: "Reviews" },
+      bookNow: "Boek een datum",
       switchToEnglish: "Overschakelen naar Engels",
       switchToDutch: "Overschakelen naar Nederlands",
       viewOnAirbnb: "Bekijk op Airbnb",
@@ -13,8 +13,8 @@ const dict = {
       hero: {
         headline: "Rustige Weekenden\nProductieve Weekdagen",
         body: "Boek de schuur via Airbnb voor een weekendje weg — of plan je zakelijke bijeenkomst, privéfeest of fotoshoot doordeweeks.",
-        cta: "Boek Je Verblijf",
-        ctaSecondary: "Bekijk op Airbnb",
+        cta: "Boek een datum",
+        ctaSecondary: "Boek een overnachting",
       },
       featureGrid: {
         heading: "Onze mogelijkheden",
@@ -131,8 +131,8 @@ const dict = {
   },
   en: {
     common: {
-      nav: { home: "Home", gallery: "Gallery", area: "Area", reviews: "Reviews" },
-      bookNow: "Book Now",
+      nav: { whatWeHost: "What we host", pricing: "Pricing", availability: "Availability", reviews: "Reviews" },
+      bookNow: "Book an event",
       switchToEnglish: "Switch to English",
       switchToDutch: "Switch to Dutch",
       viewOnAirbnb: "View on Airbnb",
@@ -141,8 +141,8 @@ const dict = {
       hero: {
         headline: "From Relaxed Weekends\nTo Productive Weekdays",
         body: "Book the barn on Airbnb for a weekend away — or plan your business, private events, photoshoots and more.",
-        cta: "Book Your Stay",
-        ctaSecondary: "View on Airbnb",
+        cta: "Book an event",
+        ctaSecondary: "Book an overnight stay",
       },
       featureGrid: {
         heading: "Our possibilities",

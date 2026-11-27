@@ -24,7 +24,7 @@ export function HorizontalGallery() {
   );
 
   return (
-    <section className="w-full bg-background py-20">
+    <section id="gallery" className="w-full bg-background py-20">
       <div className="mx-auto mb-8 flex max-w-6xl items-baseline justify-between gap-4 px-6 sm:px-10">
         <h2 className="text-3xl font-semibold text-foreground sm:text-4xl">{t.gallery.heading}</h2>
         <Link href="/gallery" className="shrink-0 text-sm font-medium text-accent hover:underline">

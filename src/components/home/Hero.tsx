@@ -29,22 +29,20 @@ export function Hero() {
         </h1>
         <p className="max-w-xl text-sm text-white/80">{t.home.hero.body}</p>
         <div className="flex flex-wrap gap-3">
-          <Link
-            href="/book"
-            className="inline-flex w-fit items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-medium text-ink hover:bg-white/90"
-          >
-            {t.home.hero.cta}
-            <span aria-hidden>↗</span>
-          </Link>
           <a
             href={site.airbnbUrl}
             target="_blank"
             rel="noopener"
+            className="inline-flex w-fit items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-medium text-ink hover:bg-white/90"
+          >
+            {t.home.hero.cta}
+          </a>
+          <Link
+            href="#request"
             className="inline-flex w-fit items-center gap-2 rounded-full border border-white/65 px-6 py-3 text-sm font-medium text-white hover:bg-white/10"
           >
             {t.home.hero.ctaSecondary}
-            <span aria-hidden>↗</span>
-          </a>
+          </Link>
         </div>
       </div>
     </section>

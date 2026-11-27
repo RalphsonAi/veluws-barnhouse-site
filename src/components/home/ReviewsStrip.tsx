@@ -8,7 +8,7 @@ export function ReviewsStrip() {
   const { locale, t } = useLocale();
 
   return (
-    <section className="w-full bg-muted-bg px-6 py-20 sm:px-10">
+    <section id="reviews" className="w-full bg-muted-bg px-6 py-20 sm:px-10">
       <div className="mx-auto mb-10 max-w-6xl text-center">
         <h2 className="font-serif text-3xl font-medium text-foreground sm:text-4xl">{t.reviews.heading}</h2>
         <p className="mt-2 text-muted">

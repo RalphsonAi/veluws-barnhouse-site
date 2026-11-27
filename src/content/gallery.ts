@@ -20,6 +20,7 @@ export interface GalleryImage {
 // Real photos, not placeholders — add more the same way (crop/resize into
 // public/images/gallery, then add an entry here) as the owner sends more.
 export const galleryImages: GalleryImage[] = [
+  { id: "business-working", src: "/images/gallery/business-working.jpg", alt: { nl: "Twee mensen werken aan de eettafel op laptops", en: "Two people working at the dining table on laptops" }, category: "dining", width: 2200, height: 1467 },
   { id: "exterior-deck-lounge", src: "/images/gallery/exterior-deck-lounge.jpg", alt: { nl: "Buitenlounge op het terras met de zwarte gevel van de schuur", en: "Outdoor deck lounge area with the barn's black facade" }, category: "exterior", width: 2200, height: 1467 },
   { id: "exterior-deck-wide", src: "/images/gallery/exterior-deck-wide.jpg", alt: { nl: "Wijds uitzicht over het terras en de tuin", en: "Wide view of the deck and garden" }, category: "exterior", width: 1467, height: 2200 },
   { id: "exterior-facade-detail", src: "/images/gallery/exterior-facade-detail.jpg", alt: { nl: "Close-up van de geschilderde bakstenen topgevel", en: "Close-up of the painted brick gable end" }, category: "exterior", width: 2200, height: 1467 },
@@ -50,14 +51,12 @@ export const galleryImages: GalleryImage[] = [
   { id: "living-shelf-detail", src: "/images/gallery/living-shelf-detail.jpg", alt: { nl: "Zwevende wandplank boven de bank", en: "Floating shelf styling above the sofa" }, category: "interior", width: 1467, height: 2200 },
 ];
 
-export const heroImage = galleryImages.find((i) => i.id === "exterior-deck-lounge")!;
-// Order matches the three things the property is positioned for — see
-// t.home.featureGrid.captions in translations.ts (Workshops & Meetings /
-// Getaways / Events & Parties) — keep both in sync if either changes.
+export const heroImage = galleryImages.find((i) => i.id === "living-room-birdseye")!;
+// Order matches the canvas design's three cards — Business / Private / Getaway
+// weekends — see t.home.featureGrid.captions in translations.ts; keep both in
+// sync if either changes.
 export const featureGridImages = [
-  galleryImages.find((i) => i.id === "dining-area-wide")!,
-  galleryImages.find((i) => i.id === "living-room-lounge")!,
-  galleryImages.find((i) => i.id === "exterior-deck-dining")!,
+  galleryImages.find((i) => i.id === "business-working")!,
+  galleryImages.find((i) => i.id === "exterior-deck-wide")!,
+  galleryImages.find((i) => i.id === "bedroom-double")!,
 ];
-export const darkSectionImage = galleryImages.find((i) => i.id === "great-room-overview")!;
-export const splitFeatureImage = galleryImages.find((i) => i.id === "living-shelf-detail")!;

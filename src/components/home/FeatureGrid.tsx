@@ -37,7 +37,7 @@ export function FeatureGrid() {
               ))}
             </ul>
             <Link
-              href="/book"
+              href="#request"
               className="mt-4 border-t border-border pt-3 text-sm font-medium text-accent hover:underline"
             >
               {t.home.featureGrid.ctaLabel}

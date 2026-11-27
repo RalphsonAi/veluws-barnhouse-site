@@ -10,10 +10,10 @@ export function SiteHeader({ variant = "solid" }: { variant?: "solid" | "overlay
   const isOverlay = variant === "overlay";
 
   const navLinks = [
-    { href: "/", label: t.common.nav.home },
-    { href: "/gallery", label: t.common.nav.gallery },
-    { href: "/area", label: t.common.nav.area },
-    { href: "/reviews", label: t.common.nav.reviews },
+    { href: "/#options", label: t.common.nav.whatWeHost },
+    { href: "/#request", label: t.common.nav.pricing },
+    { href: "/#availability", label: t.common.nav.availability },
+    { href: "/#reviews", label: t.common.nav.reviews },
   ];
 
   return (
@@ -40,18 +40,17 @@ export function SiteHeader({ variant = "solid" }: { variant?: "solid" | "overlay
         ))}
       </nav>
       <div className="flex items-center gap-3">
-        <LanguageSwitcher variant={variant} />
         <Link
-          href="/book"
+          href="/#request"
           className={
             isOverlay
               ? "inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-medium text-ink hover:bg-white/90"
-              : "inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 text-sm font-medium text-white hover:bg-ink/90"
+              : "inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-accent-foreground hover:opacity-90"
           }
         >
           {t.common.bookNow}
-          <span aria-hidden>↗</span>
         </Link>
+        <LanguageSwitcher variant={variant} />
       </div>
     </header>
   );
