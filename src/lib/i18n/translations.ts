@@ -59,6 +59,7 @@ const dict = {
     gallery: {
       heading: "Binnen in de schuur",
       subheading: "De schuur, ruimte voor ruimte — woon- en eetkamer, keuken, slaapkamers en het terras buiten.",
+      scrollHint: "Scroll voor meer →",
       viewAll: "Bekijk alle foto's →",
       categories: {
         all: "Alles",
@@ -187,6 +188,7 @@ const dict = {
     gallery: {
       heading: "Inside the barn",
       subheading: "The barn, room by room — living and dining, kitchen, bedrooms, and the deck outside.",
+      scrollHint: "Scroll to see more →",
       viewAll: "View all photos →",
       categories: {
         all: "All",

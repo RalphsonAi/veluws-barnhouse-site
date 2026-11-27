@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { featureGridImages } from "@/content/gallery";
+import { site } from "@/content/site";
 import { useLocale } from "@/lib/i18n/LanguageContext";
 
 export function FeatureGrid() {
@@ -10,40 +11,59 @@ export function FeatureGrid() {
   const captions = t.home.featureGrid.captions;
 
   return (
-    <section id="options" className="mx-auto w-full max-w-[100rem] px-6 py-24 sm:px-10 lg:px-16">
-      <div className="mb-12 max-w-3xl">
-        <h2 className="font-serif text-4xl font-medium text-foreground sm:text-5xl">
+    <section id="options" className="mx-auto w-full max-w-[76.25rem] px-6 py-16 sm:px-8">
+      <div className="mb-10 text-center">
+        <h2 className="font-serif text-[1.875rem] font-medium text-foreground">
           {t.home.featureGrid.heading}
         </h2>
-        <p className="mt-4 text-lg text-muted">{t.home.featureGrid.subheading}</p>
+        <p className="mt-2 text-sm text-muted">{t.home.featureGrid.subheading}</p>
       </div>
-      <div className="grid gap-x-6 gap-y-10 sm:grid-cols-3">
-        {featureGridImages.map((image, i) => (
-          <div key={image.id} className="flex flex-col">
-            <p className="mb-3 text-xl font-medium text-foreground">{captions[i].title}</p>
-            <div className="group relative aspect-[4/3] overflow-hidden rounded-2xl">
-              <Image
-                src={image.src}
-                alt={image.alt[locale]}
-                fill
-                sizes="(min-width: 640px) 33vw, 100vw"
-                className="object-cover transition duration-500 group-hover:scale-105"
-              />
-            </div>
-            <p className="mt-3 text-muted">{captions[i].body}</p>
-            <ul className="mt-4 flex flex-col gap-1.5 text-sm text-foreground">
-              {captions[i].bullets.map((bullet) => (
-                <li key={bullet}>{bullet}</li>
-              ))}
-            </ul>
-            <Link
-              href="#request"
-              className="mt-4 border-t border-border pt-3 text-sm font-medium text-accent hover:underline"
+      <div className="grid gap-7 [grid-template-columns:repeat(auto-fit,minmax(300px,1fr))]">
+        {featureGridImages.map((image, i) => {
+          const isLast = i === featureGridImages.length - 1;
+          return (
+            <div
+              key={image.id}
+              className="flex flex-col overflow-hidden rounded-[1.25rem] bg-card shadow-[0_1px_3px_rgba(38,32,25,0.06)]"
             >
-              {t.home.featureGrid.ctaLabel}
-            </Link>
-          </div>
-        ))}
+              <div className="relative h-[190px] w-full">
+                <Image
+                  src={image.src}
+                  alt={image.alt[locale]}
+                  fill
+                  sizes="(min-width: 640px) 33vw, 100vw"
+                  className="object-cover"
+                />
+              </div>
+              <div className="flex flex-1 flex-col gap-4 px-8 pb-8 pt-7">
+                <h3 className="font-serif text-[1.375rem] font-medium text-foreground">{captions[i].title}</h3>
+                <p className="text-sm leading-relaxed text-muted">{captions[i].body}</p>
+                <ul className="flex flex-col gap-2 text-sm text-foreground">
+                  {captions[i].bullets.map((bullet) => (
+                    <li key={bullet}>{bullet}</li>
+                  ))}
+                </ul>
+                {isLast ? (
+                  <a
+                    href={site.airbnbUrl}
+                    target="_blank"
+                    rel="noopener"
+                    className="mt-auto border-t border-border pt-3.5 text-[0.8125rem] font-semibold text-accent"
+                  >
+                    {t.common.viewOnAirbnb} →
+                  </a>
+                ) : (
+                  <Link
+                    href="#request"
+                    className="mt-auto border-t border-border pt-3.5 text-[0.8125rem] font-semibold text-accent"
+                  >
+                    {t.home.featureGrid.ctaLabel}
+                  </Link>
+                )}
+              </div>
+            </div>
+          );
+        })}
       </div>
     </section>
   );
