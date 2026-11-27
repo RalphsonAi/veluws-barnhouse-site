@@ -1,14 +1,13 @@
-// Local dev uses SQLite (file:./dev.db) for zero-setup testing.
-// Before going live, switch the datasource below to:
-//   provider = "postgresql"
-//   url      = env("DATABASE_URL")
-// and run `npx prisma migrate dev` again against the real Neon connection string.
+// Production uses Vercel's Prisma Postgres (DATABASE_URL = the unpooled/direct
+// connection string, not DATABASE_URL_POOLED — the booking lock in
+// lib/availability/index.ts takes a session-scoped pg_advisory_xact_lock,
+// which a transaction-mode pooler can silently break).
 // Enums are deliberately modeled as plain strings (see src/lib/enums.ts for the
-// allowed values) rather than Prisma `enum`, since SQLite has no native enum type
-// and this keeps the schema identical across dev (SQLite) and prod (Postgres).
+// allowed values) rather than Prisma `enum`, for parity with the SQLite this
+// schema ran on during local development.
 
 datasource db {
-  provider = "sqlite"
+  provider = "postgresql"
   url      = env("DATABASE_URL")
 }
 

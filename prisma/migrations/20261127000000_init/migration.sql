@@ -1,9 +1,12 @@
+-- CreateSchema
+CREATE SCHEMA IF NOT EXISTS "public";
+
 -- CreateTable
 CREATE TABLE "Booking" (
-    "id" TEXT NOT NULL PRIMARY KEY,
+    "id" TEXT NOT NULL,
     "type" TEXT NOT NULL,
-    "startDate" DATETIME NOT NULL,
-    "endDate" DATETIME NOT NULL,
+    "startDate" TIMESTAMP(3) NOT NULL,
+    "endDate" TIMESTAMP(3) NOT NULL,
     "timeSlot" TEXT,
     "occasion" TEXT,
     "guestName" TEXT NOT NULL,
@@ -14,29 +17,35 @@ CREATE TABLE "Booking" (
     "priceCents" INTEGER NOT NULL,
     "currency" TEXT NOT NULL DEFAULT 'EUR',
     "status" TEXT NOT NULL,
-    "createdAt" DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
-    "updatedAt" DATETIME NOT NULL
+    "createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    "updatedAt" TIMESTAMP(3) NOT NULL,
+
+    CONSTRAINT "Booking_pkey" PRIMARY KEY ("id")
 );
 
 -- CreateTable
 CREATE TABLE "BlockedDate" (
-    "id" TEXT NOT NULL PRIMARY KEY,
+    "id" TEXT NOT NULL,
     "source" TEXT NOT NULL,
-    "startDate" DATETIME NOT NULL,
-    "endDate" DATETIME NOT NULL,
+    "startDate" TIMESTAMP(3) NOT NULL,
+    "endDate" TIMESTAMP(3) NOT NULL,
     "uid" TEXT,
     "rawSummary" TEXT,
-    "createdAt" DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
-    "updatedAt" DATETIME NOT NULL
+    "createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    "updatedAt" TIMESTAMP(3) NOT NULL,
+
+    CONSTRAINT "BlockedDate_pkey" PRIMARY KEY ("id")
 );
 
 -- CreateTable
 CREATE TABLE "IcalSyncLog" (
-    "id" TEXT NOT NULL PRIMARY KEY,
-    "ranAt" DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    "id" TEXT NOT NULL,
+    "ranAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
     "status" TEXT NOT NULL,
     "errorMessage" TEXT,
-    "eventsImported" INTEGER
+    "eventsImported" INTEGER,
+
+    CONSTRAINT "IcalSyncLog_pkey" PRIMARY KEY ("id")
 );
 
 -- CreateIndex
@@ -53,3 +62,4 @@ CREATE INDEX "BlockedDate_startDate_endDate_idx" ON "BlockedDate"("startDate", "
 
 -- CreateIndex
 CREATE INDEX "BlockedDate_source_idx" ON "BlockedDate"("source");
+
